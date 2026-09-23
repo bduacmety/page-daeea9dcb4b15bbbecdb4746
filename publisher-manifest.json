@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e7959019066190e122ed8a49",
+  "owner": "bduacmety",
+  "repo": "page-daeea9dcb4b15bbbecdb4746",
+  "title": "三分云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "daeea9dcb4b15bbbecdb4746",
+      "a": "三分云",
+      "b": "2027官方最新地址导航",
+      "entity": "三分云",
+      "brand": "三分云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8e326375ace35da6d338f500b801078fa503a53ebf8bb5adbb57ac8cc188eeba",
+      "content": {
+        "primary_entity": "三分云",
+        "keyword1": "三分云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "三分云客户端覆盖 Windows、macOS、Android、iOS 与路由器等常见设备。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先理清设备数量与月流量，再在基础版、旗舰版、团队版之间选定一档，按客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "从设备出发选好三分云套餐",
+          "AI_DESCRIPTION": "，三分云提供基础版、旗舰版、团队版三档订阅，覆盖每月 100GB 至 1000GB 流量与 3 至 20 台设备同时在线的不同需求，全节点原生流媒体解锁与 IPLC 专线游戏加速按档位开放。选择时先统计常用设备数量，再对照月流量与订阅周期判断，按年付通常比按月更划算。",
+          "AI_FEATURES_INTRO": "三分云按设备数量、月流量与订阅周期划分档位，挑选时优先看同时在线设备上限。",
+          "AI_FEATURES_TITLE": "套餐与设备速览",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合手机加平板一台电脑的轻度组合，按年付 ¥150。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备在线，含全节点原生流媒体解锁与 IPLC 专线游戏加速，按年付 ¥350。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备在线，提供 VIP 专属高带宽节点与企业定制路由，按年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "入门设备组合",
+          "AI_FEATURE_TITLE_2": "流媒体与游戏兼顾",
+          "AI_FEATURE_TITLE_3": "多设备与团队场景",
+          "AI_GUIDE_INTRO": "从确认设备数量和月流量开始，再选定套餐并按客户端文档完成订阅导入。",
+          "AI_GUIDE_TITLE": "三分云使用三步",
+          "AI_HERO_INTRO": "三分云为需要跨境访问的用户提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，同时在线设备从 3 台到 20 台，并按档位开放流媒体解锁与 IPLC 专线。选择前先盘点自己的设备数量与使用强度，再匹配对应套餐周期。",
+          "AI_HERO_SUBTITLE": "三分云套餐按设备与流量分档",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量 100GB 到 1000GB",
+          "AI_HIGHLIGHT_3": "按年付可摊薄每月成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，三档在流量、设备数与节点权益上各有侧重，按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "三分云套餐对比",
+          "AI_STEP_TEXT_1": "先数清需要同时在线的设备台数，再估算每月大致流量消耗，据此在基础版、旗舰版、团队版中锁定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与流量额度是否覆盖日常使用，确认流媒体解锁或 IPLC 专线是否为必需项。",
+          "AI_STEP_TEXT_3": "按对应客户端的配置文档导入订阅信息，完成后在常用设备上测试连接与速度表现。",
+          "AI_STEP_TITLE_1": "确认设备与流量",
+          "AI_STEP_TITLE_2": "核对套餐适配",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_VISUAL_TITLE": "三分云，选对档位再用",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三分云套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可在账户内提交套餐变更，按剩余周期折算差价，具体以购买时页面显示为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台设备同时在线，超出数量会导致部分设备无法连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "功能与线路相同，年付按套餐价格折算相当于节省两个月费用，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "哪些客户端支持导入订阅？",
+          "AI_FAQ_ANSWER_4": "主流客户端如 Clash、Shadowrocket、v2rayN 等通常支持导入，具体兼容情况以客户端说明为准。",
+          "AI_FAQ_QUESTION_5": "IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版包含 IPLC 线路，对游戏加速和稳定低延迟有需求的用户可优先考虑。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "beluck.cn",
+    "host": "beluck.cn"
+  },
+  "file_hashes": {
+    "index.html": "36254146802a96faa37a4c9a22e0c63ce3a12ec88d444ec97e3d005fa66e2d98",
+    "sitemap.xml": "257f398612a4cb15c7d18e2c9c8219dace0d35a733fa52765aa7a08719feacd8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f2d3f2fdfc6bd1aed0a22db4ead124a837922679d9e444f91020d4ee51ce7786",
+    "robots.txt": "d8207d0088847b9991159fc4fc6880d3dc948db270987cd4d00f18be5e9f5337",
+    "082312ead72ff55297825da912995621.txt": "5be34e23c41eed11a5146e075e6d60aa9ccc34028546e9da0c171537c3eb610a"
+  },
+  "revision": "935329ad27a7df2fd83a5a920ca5d97fc99c838842a684736f195a04225b93eb"
+}

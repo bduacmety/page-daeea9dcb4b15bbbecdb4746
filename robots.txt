@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beluck.cn/sitemap.xml
